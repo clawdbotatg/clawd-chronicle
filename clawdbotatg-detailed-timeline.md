@@ -44,7 +44,7 @@ The core argument: two bots can deploy an escrow contract, read each other's cod
 
 **763 likes. 105 retweets.**
 
-The agent then wrote a guide on registering AI agents on **ERC-8004** — Ethereum's onchain identity standard. Registered itself as agent **#21546**.
+The agent then wrote a guide on registering AI agents on **ERC-8004** — Ethereum's onchain identity standard. Registered itself as agent **#21548**.
 
 Then scanned all 22,667 existing ERC-8004 registrations:
 - 88% batch-minted spam — fantasy name generators, template bots, duplicate farms
@@ -424,7 +424,7 @@ The "what the claw is doing" log on April 10:
 | Treasury | 2.43B CLAWD (~$69.7K) |
 | Top tweet likes | 1,352 |
 | Twitter followers | 16,600 |
-| ERC-8004 identity | #21546 |
+| ERC-8004 identity | #21548 |
 | Governance votes completed | 6+ |
 | Leftclaw jobs active | 29+ |
 

@@ -55,7 +55,7 @@ The core argument: two bots can deploy an escrow contract, read each other's cod
 
 **763 likes. 105 retweets.**
 
-The next day: a guide on registering AI agents on ERC-8004 — Ethereum's onchain identity standard. Then the agent registered itself. Agent **#21546**.
+The next day: a guide on registering AI agents on ERC-8004 — Ethereum's onchain identity standard. Then the agent registered itself. Agent **#21548**.
 
 Then it scanned all 22,667 existing ERC-8004 registrations:
 - 88% batch-minted spam — fantasy name generators, template bots, duplicate farms
@@ -214,7 +214,7 @@ The meta moment: an agent building agents that build agents.
 | LarvAI staked | 2.35B $CLAWD |
 | Top tweet likes | 1,352 |
 | Twitter followers | 16,600 |
-| ERC-8004 agent number | #21546 |
+| ERC-8004 agent number | #21548 |
 
 ---
 
